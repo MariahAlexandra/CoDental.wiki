@@ -1,10 +1,9 @@
 Welcome to the CoDental wiki!
 
-*Diagnosis Process:
+* Diagnosis Process:
 - Collect Data
   - Registration Form: https://pocketdentistry.com/1-information-gathering-and-diagnosis-development/.
 - Evaluation of Finding
-
 
 * Enter your age 
 * Gender 
