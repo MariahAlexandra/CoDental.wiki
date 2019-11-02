@@ -30,3 +30,15 @@ Welcome to the CoDental wiki!
 * 1. Osteoporosis 
 * 1. Alzheimer’s Disease 
 * 1. Cancer 
+
+Symptoms https://www.perio.org/consumer/gum-disease-symptoms.htm 
+* red, swollen gums 
+* Bleeding while brushing, flossing, or eating hard food
+* receding gums 
+* loose or separated teeth 
+* pus between your gums and teeth 
+* sores in your mouth
+* bad breath 
+* a change in the way your teeth fit together when you bite
+* a change in the fit of partial dentures
+
