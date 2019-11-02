@@ -20,5 +20,5 @@ Y/N Questionare:
 15. Have you ever had any difficult extractions in the past?
 16. Have you ever had any prolonged bleeding following extractions?
 17. Do you wear dentures to partials?
-   - If yes, date of placement?
+    - If yes, date of placement?
 18. Have you ever received oral hygiene instructions regarding the care of your teeth and gums?
