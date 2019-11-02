@@ -1,6 +1,7 @@
 Welcome to the CoDental wiki!
 * Enter your age 
 * Gender 
+1. https://www.perio.org/consumer/gum-disease-and-women 
 * Are you taking any medications? 
 * Are you pregnant? 
 * Hormones affect dental health 
