@@ -9,6 +9,8 @@ Welcome to the CoDental wiki!
 * How often do they go for a dental cleaning/checkup? 
 * People’s diet 
 * How much water they drink 
+* Do they drink tap water?
+* https://www.mouthhealthy.org/en/az-topics/a/aging-and-dental-health 
 * How often they brush their teeth, how often they floss 
 * 1. Do you drink alcohol? 
 * 1. Dehydration decreases the saliva flow in your mouth, and therefore keeps bacteria from being naturally washed off of the enamel of your teeth. This process explains why high alcohol consumption is associated with the presence of plaque and higher incidences of tooth decay.
