@@ -10,6 +10,8 @@ Welcome to the CoDental wiki!
 * People’s diet 
 * How much water they drink 
 * Do they drink tap water?
+* Do you drink soda? 
+* 1. How often/regular basis? 
 * https://www.mouthhealthy.org/en/az-topics/a/aging-and-dental-health 
 * How often they brush their teeth, how often they floss 
 * 1. Do you drink alcohol? 
