@@ -10,10 +10,10 @@ Y/N Questionare:
 8. Do you have any sores or lumps in or near your mouth?
 9. Have you had any head, neck or jaw injuries?
 10. Have you ever experienced any of the following in your jaw?
-   - Clicking?
-   - Pain(Joint, Ear, Side of face)?
-   - Difficulty in opening or closing?
-   - Difficulty in chewing?
+    - Clicking?
+    - Pain(Joint, Ear, Side of face)?
+    - Difficulty in opening or closing?
+    - Difficulty in chewing?
 11. Do you have frequent headaches?
 12. Do you clench or grind your teeth?
 13. Do you bite your lips or cheeks frequently?
