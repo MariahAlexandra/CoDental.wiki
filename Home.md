@@ -44,3 +44,5 @@ Symptoms https://www.perio.org/consumer/gum-disease-symptoms.htm
 * a change in the way your teeth fit together when you bite
 * a change in the fit of partial dentures
 
+
+
