@@ -2,6 +2,8 @@ Welcome to the CoDental wiki!
 
 * Diagnosis Process:
   - Collect Data
+    - Oral Visitation History
+    - Psychological History
     - Registration Form: https://pocketdentistry.com/1-information-gathering-and-diagnosis-development/.
   - Evaluation of Finding
 
