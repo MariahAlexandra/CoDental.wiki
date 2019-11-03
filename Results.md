@@ -1,0 +1,12 @@
+* Brushing too hard - https://www.everydayhealth.com/hs/sensitive-teeth/brush-teeth-too-hard/ 
+* Gingivitis - https://www.medicalnewstoday.com/articles/241721.php#complications 
+* Gum/Periodontal Disease - https://www.webmd.com/oral-health/features/gums-problems-gingivitis#1
+* Night Guard/Grinding Teeth - https://www.webmd.com/oral-health/guide/mouth-guards#1 
+* Wisdom Teeth - https://www.mayoclinic.org/tests-procedures/wisdom-tooth-extraction/about/pac-20395268 
+* Braces - https://www.webmd.com/oral-health/guide/braces-and-retainers#1 
+* Cavities - https://www.mayoclinic.org/diseases-conditions/cavities/symptoms-causes/syc-20352892 
+* Gum recession - https://www.medicalnewstoday.com/articles/312992.php#effects 
+* Root Canal - https://www.aae.org/patients/root-canal-treatment/what-is-a-root-canal/root-canal-explained/ 
+* Infection - https://www.mayoclinic.org/diseases-conditions/tooth-abscess/symptoms-causes/syc-20350901 
+*  
+
