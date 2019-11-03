@@ -1,5 +1,7 @@
 1. Personal Information:
+    - Name/Age/Gender:
 2. Medications/Diet
 3. Habits
+    - Do you gums bleed while brushing or flossing? yes -> https://www.everydayhealth.com/hs/sensitive-teeth/brush-teeth-too-hard/ No -> gingivitis -> https://www.medicalnewstoday.com/articles/241721.php#complications
 4. Dental Insurance
 5. Symptoms
