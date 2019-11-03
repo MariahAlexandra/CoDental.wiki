@@ -18,12 +18,8 @@ Y/N Questionare:
 12. Do you clench or grind your teeth?
 13. Do you bite your lips or cheeks frequently?
 14. Have you noticed any loosening of your teeth?
-16. Have you ever had gum (periodontal) disease treatment?
-17. Ever worn a bite plate or other appliance?
-18. Have you ever had any difficult extractions in the past?
-19. Have you ever had any prolonged bleeding following extractions?
-20. Do you wear dentures to partials?
-    - If yes, date of placement?
+18. Have you ever had any difficult extractions recently?
+20. Do you wear dentures or partials?
 21. Have you ever received oral hygiene instructions regarding the care of your teeth and gums?
 
 WOMEN ONLY:
