@@ -24,27 +24,27 @@ yes-> https://www.guardiandirect.com/resources/articles/5-medications-may-be-cau
 yes->braces->yes> wax
 yes->braces-> no-> https://www.webmd.com/oral-health/ss/slideshow-mouth-problems 
 
-10. Have you ever experienced any of the following in your jaw?
+9. Have you ever experienced any of the following in your jaw?
     - Clicking?
     - Pain(Joint, Ear, Side of face)?
     - Difficulty in opening or closing?
     - Difficulty in chewing?
 
-11. Do you have frequent headaches?
+10. Do you have frequent headaches?
 yes->grinding teeth
 
-12. Do you clench or grind your teeth?
+11. Do you clench or grind your teeth?
 
-13. Do you bite your lips or cheeks frequently?
+12. Do you bite your lips or cheeks frequently?
 yes-> braces-> https://www.webmd.com/oral-health/guide/braces-and-retainers#1
 
-14. Have you noticed any loosening of your teeth?
+13. Have you noticed any loosening of your teeth?
 
-18. Have you ever had any difficult extractions recently?
+14. Have you ever had any difficult extractions recently?
 
-20. Do you wear dentures or partials?
+15. Do you wear dentures or partials?
 
-21. Have you ever received oral hygiene instructions regarding the care of your teeth and gums?
+16. Have you ever received oral hygiene instructions regarding the care of your teeth and gums?
 no-> https://www.mayoclinic.org/healthy-lifestyle/adult-health/in-depth/dental/art-20045536
 
 WOMEN ONLY:
