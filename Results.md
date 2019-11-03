@@ -8,5 +8,6 @@
 * Gum recession - https://www.medicalnewstoday.com/articles/312992.php#effects 
 * Root Canal - https://www.aae.org/patients/root-canal-treatment/what-is-a-root-canal/root-canal-explained/ 
 * Infection - https://www.mayoclinic.org/diseases-conditions/tooth-abscess/symptoms-causes/syc-20350901 
-*  
+* Tooth Trauma - https://www.aae.org/patients/dental-symptoms/traumatic-dental-injuries/
+* 
 
