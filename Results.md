@@ -15,3 +15,4 @@
 * Low Cost Dental services - https://www.hhs.gov/answers/health-care/where-can-i-find-low-cost-dental-care/index.html 
 * Dental Care and Pregnancy - https://www.webmd.com/oral-health/dental-care-pregnancy#1 
 * Medications - https://www.guardiandirect.com/resources/articles/5-medications-may-be-causing-your-teeth-decay 
+* Used illegal substances - https://www.webmd.com/oral-health/drug-abuse-mouth#1 
