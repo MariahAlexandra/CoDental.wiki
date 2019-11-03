@@ -39,6 +39,8 @@ yes->grinding teeth
 yes-> braces-> https://www.webmd.com/oral-health/guide/braces-and-retainers#1
 
 13. Have you noticed any loosening of your teeth?
+tooth trauma - https://www.aae.org/patients/dental-symptoms/traumatic-dental-injuries/
+periodontal disease - https://www.webmd.com/oral-health/features/gums-problems-gingivitis#1
 
 14. Have you ever had any difficult extractions recently?
 
