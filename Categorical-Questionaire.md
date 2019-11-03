@@ -6,4 +6,9 @@
     - Do you gums bleed while brushing or flossing? yes -> https://www.everydayhealth.com/hs/sensitive-teeth/brush-teeth-too-hard/ No -> gingivitis -> https://www.medicalnewstoday.com/articles/241721.php#complications
 4. Dental Insurance
 5. Symptoms
+    - Have you ever experienced any of the following in your jaw?
+      - Clicking?
+      - Pain(Joint, Ear, Side of face)?
+      - Difficulty in opening or closing?
+      - Difficulty in chewing?
     - Do you feel pain to any of your teeth? https://www.mayoclinic.org/diseases-conditions/tooth-abscess/symptoms-causes/syc-20350901 fever-> yes-> absence -> emergency room
