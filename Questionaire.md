@@ -18,7 +18,6 @@ Y/N Questionare:
 12. Do you clench or grind your teeth?
 13. Do you bite your lips or cheeks frequently?
 14. Have you noticed any loosening of your teeth?
-15. Does food tend to become caught between your teeth?
 16. Have you ever had gum treatment?
 17. Ever worn a bite plate or other appliance?
 18. Have you ever had any difficult extractions in the past?
